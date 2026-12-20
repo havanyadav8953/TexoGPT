@@ -1,0 +1,8 @@
+HavenGrid AI — Phase 2 Step 10 validation baseline
+App.tsx and App.css are unchanged from Step 9 to preserve features.
+Static checks: TypeScript transpilation diagnostics 0; top-level CSS parse errors 0.
+Local verification required: npm run build; npm run dev.
+Test Chrome, Edge, Firefox, Safari where available.
+Viewport widths: 320, 360, 390, 768, 820, 1024, 1366, 1920, 2560, 3840.
+Check horizontal overflow, sidebar, chat search/rename/delete, six modes, /demo rendering, attachments, themes, settings, export, keyboard and orientation changes.
+Real mobile keyboard and touch tests require actual devices. No browser or production build test has been performed here.
